@@ -1,0 +1,160 @@
+S01P01E5	%!%t1Tu veux aller où ?%#
+S01P0314	%!%t1Ho ! Tu viens régler ton TS, c'est ça ?!%#
+S01P031C	%!%t1Tu veux régler ton TS ? Je vais t'aider !%#
+S01P050F	%!%t1Ho ho ! Tâche de te faire un max de %$ !|Alors, tu sors où ?%#
+S01P0546	%!Reviens quand tu seras prêt, d'accord ?%#
+S01P055D	%!Tu prends cette mission ?$
+S01P0568	Ouais
+S01P056F	Nan
+S01P0583	%!Bon, ben… bonne route !%#
+S01P068B	%!%t1Bon retour ! Voulez-vous sauvegarder ?$
+S01P0693	%!%t1On sauvegarde ?$$1
+S01P069E	Vas-y
+S01P06A5	Non
+S01P06C2	%!D'accord. Dites-le-moi quand vous serez prêt !%#
+S01P06CA	%!Préviens-moi quand t'es prêt !%#
+S01P06D7	%!%t1Compris !/Sauvegarde%.$
+S01P06DF	%!%t1OK !$
+S01P06FE	%!%t1Erreur ! Je réessaie ?$$1
+S01P0706	%!%t1Oups, une erreur. On réessaie ?$
+S01P0711	Vas-y
+S01P0718	Non
+S01P0730	%!D'accord. Dites-le-moi quand vous serez prêt !%#
+S01P0738	%!Préviens-moi quand t'es prêt !%#
+S01P074D	$1Partie sauvegardée.%#
+S01P0755	$1C'est sauvegardé !%#
+S04P0086	Oui
+S04P008D	Non
+S05P0086	Oui
+S05P008D	Non
+S05P0339	%!Bon, pas le choix…|C'est du vieux, mais on va le retaper.%#
+S05P033F	%!Tu obtiens un Ronin.%#
+S05P0371	%!Ce CPU est une épave, mais il tourne.|Et cette fois, le perds pas !%#
+S05P0377	%!Tu obtiens un PT-008.%#
+S07P0086	Oui
+S07P008D	Non
+S07P095B	ZZZzz…//ZZZzz…
+S07P0992	Transporteur bientôt au point objectif.%#
+S07P09BF	Liaison avec l'Orchidée : état nominal.%#
+S07P09D4	C'est bon, mon colonel.%#
+S07P09FB	Bien.%#
+S07P0A04	C'est l'heure./Réveille %N0.%#
+S07P0A31	%N0 ! Debout, s'il vous plaît !|On arrive au point de largage.%#
+S07P0A46	Commencez les préparatifs de sortie !%#
+S07P0A5F	ZZZzz…//ZZZzz…%#
+S07P0A7D	Allez, debout !//%N0 !%#
+S07P0AA9	%N0 ! Allez, debout ! On est arrivés.|Faut aller jouer dehors, maintenant !%#
+S07P0AC9	Debout, j'ai dit !//%N0 !!%#
+S07P0AE2	Hein… ?//Mmmmh…%#
+S07P0AFC	Déjà arrivés… ?%#
+S07P0B27	Base de ravito ennemie à 30 secondes !|Vous êtes prêt ?%#
+S07P0B46	Ouais, c'est bon…%#
+S07P0B5B	Désolé, Agnès.|À force d'attendre, j'ai piqué du nez !%#
+S07P0B8D	Ce n'est rien.|Vous êtes seul, alors soyez prudent…%#
+S07P0BB2	T'inquiète. C'est du gâteau.%#
+S07P0BD2	Prêt au largage ! Ouvre la trappe.%#
+S07P0C09	Sans nous, tu vas te sentir bien seul, hein ?!|Même si t'as peur, faut pas pleurer !%#
+S07P0C2D	Ha ha !//Parle pour toi !%#
+S07P0C42	Sois sage et garde bien la maison, Doris.%#
+S07P0C60	………%#
+S07P0C6F	Hmpf !%#
+S07P0C95	C'est parti !//J'y vais !!%#
+S07P0CC8	Tu m'entends, %N0 ?|On dirait que la voie est libre.%#
+S07P0CE3	L'Orchidée ne peut pas approcher plus près.%#
+S07P0CFE	Et on peut pas te couvrir : fais avec.%#
+S07P0D31	Reçu, Hummer !/Je t'entends bien.%#
+S07P0D51	T'en fais pas. Dans dix minutes, c'est plié.%#
+S07P0D87	Pour l'instant, rien sur les caméras…%#
+S07P0DA2	Infrarouge, rien…%#
+S07P0DB7	Sonar, rien non plus…%#
+S07P0DD2	Et pas d'alarme à la base ennemie…|Nos infos étaient bonnes !%#
+S07P0E05	C'est une occasion en or.%#
+S07P0E14	Si on prend cette base,%#
+S07P0E2F	le front ennemi va reculer, et loin !%#
+S07P0E44	Détruis vite les réservoirs de la base.%#
+S07P0E5F	Tous, sans exception !%#
+S07P0E86	Reçu !%#
+S07P0E97	Ça y est, je la vois ! J'attaque !%#
+S07P0ECA	Oh là !!/Piège sismique détecté !!%#
+S07P0EE5	Minute ! Si tu tires là,|le choc va faire sauter des mines !%#
+S07P0F17	Quoi ?!%#
+S07P0F38	Avance exactement comme je te dis !%#
+S07P0F47	Je te guide jusqu'à l'antenne des mines !%#
+S07P0F79	Compris !//Je te suis.%#
+S07P0FA6	L'objectif est à l'est.|D'abord, pivote à droite.%#
+S07P0FC1	Ensuite, tout droit !%#
+S07P0FD6	Entre PD, Av, Av, Av, Av !|Puis valide avec A !%#
+S07P101C	Non, non, non ! Pas si vite !%#
+S07P1031	Entre PD, Av, Av, Av, Av !|Puis valide avec A !%#
+S07P106E	Encore 3 cases en avant.|Tu vas voir l'antenne radar !%#
+S07P1088	Prends ton fusil !|Entre Av, Av, Av, A1, A1 !%#
+S07P10D0	Non, non, non ! Pas si vite !%#
+S07P10EA	Entre Av, Av, Av, A1, A1 !|Puis valide avec A !%#
+S07P1111	Touché ?!%#
+S07P1133	Parfait !/Objectif détruit, confirmé !%#
+S07P114E	Les mines sont désactivées !%#
+S07P1163	Tu peux bouger comme tu veux, maintenant.%#
+S07P119E	Forcément, ils m'ont repéré…%#
+S07P11C9	Hummer. Identifie l'ennemi, TS en priorité.%#
+S07P1200	Oui, oui ! Une seconde… Voyons… Ça, et ça !%#
+S07P1220	2 chars A et/3 chars B./Aucun TS en vue.%#
+S07P1244	Agnès, porte le radar à 20 km.%#
+S07P125F	Tant pis si on se fait repérer.%#
+S07P127A	Les hélicos de combat arrivent de toute façon.%#
+S07P12AB	Compris. Portée à 20 km.|Détection niveau A.%#
+S07P12CA	Doris, en attente.|Tiens-toi prête à escorter l'Orchidée.%#
+S07P1300	Reçu !%#
+S07P1312	%N0. Les obstacles restants,|à toi de les éliminer.%#
+S07P1332	L'Orchidée quitte la zone dans dix minutes.%#
+S07P1368	Reçu !%#
+S07P1376	C'est parti !!%#
+S07P13A4	L'ennemi est sur le radar en haut à droite.%#
+S07P13BF	Pendant la saisie, OPTION ouvre un menu.%#
+S07P13DA	Tu peux aussi faire défiler la carte !%#
+S07P140A	Les ennemis assombris sont hors de ta vue.%#
+S07P1425	Ça veut dire que tu ne les vois pas directement.%#
+S07P1440	Et les seules armes qui marchent contre eux,%#
+S07P145B	ce sont les missiles, grenades et roquettes !%#
+S07P1491	Autre chose : même si tu les vois,%#
+S07P14AC	il te faut une arme à portée. Sinon,%#
+S07P14C7	pas d'attaque.|Mais tu ne gâches pas de munitions.%#
+S07P14E2	Préfère les armes à large champ de tir.%#
+S07P1518	Ton TS est piloté par des puces de programme.%#
+S07P1533	À chaque tour, tu les combines pour agir.%#
+S07P154E	L'ennemi fait pareil de son côté.%#
+S07P1563	Pour gagner, devine ce qu'il va faire.%#
+S07P1599	Mets le doigt (le curseur) sur une puce,%#
+S07P15B4	et sa description s'affiche en haut.%#
+S07P15CF	Au début, aide-toi de ça pour programmer !%#
+S07P1605	À court de munitions ?|Prends la puce Rc (recharger) !%#
+S07P1620	Prends un chargeur dans ton sac !%#
+S07P1656	PV bas ?|Prends la puce Ob (objet) !%#
+S07P1671	Elle utilise un objet de ton sac.%#
+S07P1686	Choisis un RÉPA pour récupérer des PV !%#
+S07P16BC	Si ton TS porte un bouclier,%#
+S07P16D1	il réagit tout seul à une partie des attaques%#
+S07P16EC	et se protège sans que tu fasses rien !%#
+S07P171C	Détruis tous ces réservoirs rouges !%#
+S07P174C	Ennemis à 1 heure ! Deux hélicos de combat !%#
+S07P1782	Tss ! Voilà les casse-pieds…%#
+S07P17B8	Bien ! Réservoirs tous détruits !%#
+S07P17D8	On récupère %N0 et on quitte la zone.%#
+S07P17F3	Agnès, surveille bien nos arrières.%#
+S07P1808	L'opération est terminée !%#
+S07P1832	Ouf…$
+S07P1844	Je rentre.%#
+S07P186A	Quoi ?! J'ai même pas pu sortir, moi !%#
+S07P18A8	Hé, hé !/Ton arme a encore des munitions !%#
+S07P18C3	Tu pourrais changer de chargeur,|mais on manque de réserves, alors évite !%#
+S08P0086	Oui
+S08P008D	Non
+S08P01AB	Ouf… On est rentrés au QG sains et saufs !%#
+S08P01C6	L'Orchidée reste en attente au quai 103.%#
+S08P01F7	Beau travail.%#
+S08P0200	Tout le monde : réparez vos machines,|puis allez vous reposer.%#
+S08P0221	Quartier libre en attendant les ordres.%#
+S08P0252	Bien reçu !%#
+S08P0261	Ahhh !//J'ai trop faim {A2}%#
+S08P0299	Moi aussi, j'ai la dalle !|On va manger un morceau !%#
+S08P02B4	Faut embarquer Rico aussi !|Il doit bouder, tout seul à bord.%#
+S08P02D3	Ça marche !//On y va, on y va !%#

@@ -1,0 +1,15 @@
+# Champs à taille fixe : ADR (fichier) <TAB> longueur <TAB> texte (table des engins 0x4BE3C, pas 0x1C, nom sur 16 octets)
+# ⚠ 6 caractères MAX : la barre du haut en combat écrase « PV » dès le 7e (mesuré 22/11 ; l'anglais tient aussi en 6 : Dh, Beybul)
+4C1D8	16	Orchi.
+4C1F4	16	Magno.
+4C22C	16	Dollh.
+4C248	16	Char A
+4C264	16	Char B
+4C280	16	Blindé
+4C29C	16	Camion
+4C2B8	16	Hélico
+4C2D4	16	Avion
+4C2F0	16	Bomb.
+4C328	16	Radar
+4C3B4	16	Beybul
+4C3EC	16	Vampyr

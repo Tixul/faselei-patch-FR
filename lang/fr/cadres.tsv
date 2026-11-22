@@ -1,0 +1,24 @@
+# Cadres de menus agrandis : adresse (fichier) du motif « ldw (XWA),x / (XWA+2),y / (XWA+4),l / (XWA+6),h »
+# <TAB> anciens x,y,l,h <TAB> nouveaux x,y,l,h   (outil : build.py, vérifie les anciennes valeurs)
+# Menu de la base (Bazar Hangar QG Mission État Duel Biblio Sauver) : 5 -> 7 de large
+BC14	13,2,5,8	11,2,7,8
+BCF4	13,2,5,8	11,2,7,8
+BE20	13,2,5,8	11,2,7,8
+# Cadre dessiné du menu de la base : appel 0x20BBDF pushw 7,10,7(l),1(y),12(x),1
+PBBEB	12	10
+PBBE5	7	9
+# Main du curseur du menu de la base : 0x20BC94 ld (XBC+0x40),86 -> 70 (2 colonnes à gauche)
+OBC97	86	70
+# Fabricants (Kajimoto, Kobelski = 8) : descripteur sur pile x 12->11, l 6->8 (deux exemplaires)
+OE948	12	11
+OE956	6	8
+OEA40	12	11
+OEA4E	6	8
+# Cadre dessiné des fabricants (0x20E8DE) : x 11->10, l 8->10
+PE8EE	11	10
+PE8E8	8	10
+# Curseur des fabricants : ld (0x453A),80 -> 72 (texte décalé d une colonne)
+OE9C7	80	72
+# Écran de création : « Fab.:Kajimoto » — deux-points 12->11, nom 13->12 (8 lettres)
+P39E99	12	11
+P39EC4	13	12

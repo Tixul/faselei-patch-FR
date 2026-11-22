@@ -1,0 +1,175 @@
+# Menus : L<liste> <TAB> <jeu de glyphes> <TAB> français   |   J<jeu> <TAB> texte (voir tools/menus_fr.py)
+# Menu de la base
+L4D152	4D08C	Bazar
+L4D158	4D08C	Hangar
+L4D15E	4D08C	QG
+L4D164	4D08C	Mission
+L4D16A	4D08C	État
+L4D170	4D08C	Duel
+L4D174	4D08C	Biblio
+L4D17A	4D08C	Sauver
+# Rayons de la boutique
+L4D938	4D0A4	TS
+L4D93C	4D0A4	Armes
+L4D944	4D0A4	Pièces
+L4D94A	4D0A4	CPU
+L4D94E	4D0A4	Puces
+L4D954	4D0A4	Objets
+L4D95A	4D0A4	Sacs
+M4D0A4	4DE16
+# Fabricants
+L4D97E	4D0BA	Kajimoto
+L4D986	4D0BA	Taylor
+L4D98E	4D0BA	Hauser
+L4D996	4D0BA	Macfel
+L4D99E	4D0BA	Kobelski
+L4D9A6	4D0BA	Klein
+L4D9AC	4D0BA	Samson
+L4D9B4	4D0BA	Oda
+M4D0BA	4DE44
+# Types d'armes
+L4D9DA	4DE5E	Assaut
+L4D9E2	4DE5E	Mitrail
+L4D9EA	4DE5E	Pompe
+L4D9F2	4DE5E	Gatling
+L4D9FA	4DE5E	Bazooka
+L4DA02	4DE5E	Sniper
+L4DA0A	4DE5E	Grenade
+L4DA12	4DE5E	Roquet.
+L4DA1A	4DE5E	Missile
+L4DA22	4DE5E	Rayon
+L4DA28	4DE5E	Bâton
+L4DA2C	4DE5E	Lame
+L4DA32	4DE5E	Griffe
+L4DA38	4DE5E	Boucl.
+# Libellés Money / Price de l écran (tuiles du jeu dans l ordre) : mêmes places -> Fonds / Prix
+J4D072	Fonds%\Pr0123456789:x
+J4D088	ix 
+# Écran de création
+L501E4	5028C	Rang
+L501EA	5028C	Nom
+L501F6	5028C	OK
+L501FA	5028C	Nom code:
+L50204	5028C	Fab.
+L5020A	5028C	NomTS
+# Pièces anti-brouillage
+L4DA40	4DE84	Brouil.
+L4DA48	4DE84	Enduit
+L4DA50	4DE84	Blindage
+# Catégories de puces
+L4DB40	4DEDC	Déplac.
+L4DB46	4DEDC	Attaque
+L4DB4E	4DEDC	Défense
+L4DB56	4DEDC	Soutien
+# Consommables
+L4DCEA	4DEF0	Munit.
+L4DCF0	4DEF0	Répar.
+L4DCF8	4DEF0	Mine
+L4DCFE	4DEF0	Bombe
+# Textes chargés tels quels (capacité = argument du chargeur)
+J4E65E	Erreur comm.$Combat annulé
+J4EFCC	$Obtenu:$%\%d
+J4FD3E	Quitter?$$1
+J4FC66	%c2Hors armes, ça marche$en slot sans puce
+J4FFC4	Coul.
+J4FFCA	Nom
+J4FFD0	Objets
+# En-tête du hangar (mêmes places que « Setup  Equip No%% »)
+J4D140	Régl.  Équip No%%
+# Écrans État / Bibliothèque / Lien : jeu 0x4D0D4 (+ copies 0x4D0F8, 0x4D11C) désigné par lda (0x20B3C0).
+# Reconstruit en EXCLUSIF (34 glyphes max : « Cpl » etc. sont chargés juste derrière) ; TOUTES ses listes ici.
+R4D0D4	40
+R4D0F8	40
+R4D11C	40
+X4D0D4	: a
+M4D0D4	4D0F8
+M4D0D4	4D11C
+L4CFE6	4D0D4	État
+L4CFEC	4D0D4	Nom
+L4CFF2	4D0D4	Rang
+L4CFF8	4D0D4	Niv.
+L4CFFE	4D0D4	Exp
+L4D002	4D0D4	Suiv
+L4D008	4D0D4	PV
+L4D00C	4D0D4	PA
+L4D010	4D0D4	Tir
+L4D014	4D0D4	Esq
+L4D018	4D0D4	Déf
+L4D01C	4D0D4	Lut
+L4D020	4D0D4	Arm
+L4D024	4D0D4	Doss.
+L4D02C	4D0D4	Fab.
+L4D032	4D0D4	NivTS
+L4D038	4D0D4	Prix
+L4D03E	4D0D4	Lien:
+L4D044	4D0D4	État:
+L4D04C	4D0D4	Pilotes:
+L4D06E	4D0D4	a::
+# Écran de programmation : 4 jeux (capacité 0x21) désignés par lda, préfixe « Nom » commun
+# (liste Nom 0x4DB6E partagée), listes de commandes pointées par la table 0x4DC66.
+R4E3FA	21
+R4E41C	21
+R4E434	21
+R4E44E	21
+X4E3FA	Nom
+X4E41C	Nom	32
+X4E434	Nom	32
+X4E44E	Nom	32
+L4DB6E	4E3FA	Nom
+L4DB74	4E3FA	Dépl.
+L4DB7A	4E3FA	Avancer
+L4DB82	4E3FA	Foncer
+L4DB88	4E3FA	Reculer
+L4DB8E	4E3FA	PivotG
+L4DB96	4E3FA	PivotD
+L4DB9E	4E3FA	Gliss.G
+L4DBA6	4E3FA	Gliss.D
+L4DBAE	4E3FA	Demi-tr
+L4DBB4	4E3FA	Attente
+L4DBBA	4E41C	Attaq.
+L4DBC2	4E41C	Arme 1
+L4DBCA	4E41C	Arme 2
+L4DBD2	4E41C	Arme 3
+L4DBDA	4E41C	Arme 4
+L4DBE2	4E41C	Arme 5
+L4DBEA	4E41C	Arme 6
+L4DBF2	4E41C	Viser
+L4DBF8	4E41C	Chauffe
+L4DBFE	4E434	Déf.
+L4DC06	4E434	Garde
+L4DC0C	4E434	Boucl.
+L4DC14	4E434	Esq. 1
+L4DC1C	4E434	Esq. 2
+L4DC24	4E434	Esq. 3
+L4DC2C	4E44E	Sout.
+L4DC34	4E44E	Renfort
+L4DC3C	4E44E	Recharg
+L4DC44	4E44E	Analyse
+L4DC4C	4E44E	Expl.M
+L4DC52	4E44E	Pose M
+L4DC5A	4E44E	Expl.B
+L4DC60	4E44E	Objet
+# En-têtes de colonnes boutique / vente. « Name » (liste 00 01 02 03) est PARTAGÉ entre jeux :
+# chaque jeu reçoit « o » à l'index 1 (P…) -> « Nom » = 00 01 02 ; les listes qui prenaient le « a » sont retraduites.
+P4DE7A	1	o
+L4DAAA	4DE7A	Nom
+L4DAB0	4DE7A	Att
+L4DAB4	4DE7A	Déf
+P4DE92	1	o
+L4DAB8	4DE92	Nom
+L4DABE	4DE92	EsqM
+L4DAC4	4DE92	Esq
+L4DAC8	4DE92	Déf
+P4DE9E	1	o
+L4DACC	4DE9E	Nom
+L4DAD2	4DE9E	Cap
+P4DF00	1	o
+M4DF00	4DF12
+L4DD16	4DF00	Soin
+L4DD1C	4DF00	Att
+L4DD20	4DF00	Cap
+P4E110	1	o
+L4DD24	4E110	Prix
+L4DD2A	4E110	Nb
+L4DD2E	4E110	Perf
+L4DD32	4E110	Cap
