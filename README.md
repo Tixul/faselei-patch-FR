@@ -19,7 +19,7 @@ prologue et l'intro animée.
 
 ## 1.1 Ce qu'il vous faut
 
-Le patch : `patch/Faselei_FR_v1.0.ips`.
+Le patch : `patch/Faselei_FR_v1.0.1.ips`.
 
 **Votre propre** copie de la cartouche **européenne**, non modifiée et sans en-tête. Aucune ROM n'est
 fournie ici. Vérifiez-la :
@@ -58,7 +58,7 @@ Fabriquez une fois pour toutes une ROM patchée :
 - ou avec l'outil fourni (Python 3) :
 
   ```
-  python tools/ips.py apply "Faselei! (Europe).ngc" patch/Faselei_FR_v1.0.ips Faselei_FR.ngc
+  python tools/ips.py apply "Faselei! (Europe).ngc" patch/Faselei_FR_v1.0.1.ips Faselei_FR.ngc
   ```
 
 Depuis la ROM d'origine attendue, la ROM obtenue doit avoir ces empreintes, quel que soit l'outil :
@@ -69,7 +69,9 @@ Depuis la ROM d'origine attendue, la ROM obtenue doit avoir ces empreintes, quel
 | CRC32 | `1B5350B4` |
 | SHA-1 | `2862fa863d02393c4705f9750fdc04b66ab995a2` |
 
-## 1.4 Ce qui a été vérifié, ce qui ne l'a pas été (v1.0)
+## 1.4 Ce qui a été vérifié, ce qui ne l'a pas été (v1.0.1)
+
+**Nouveau en v1.0.1** : correction du fichier de patch seulement, la traduction ne change pas. La v1.0 laissait à l'outil de patch le soin de remplir une partie de la zone ajoutée (2 Mio → 4 Mio) avec des zéros ; certains outils la remplissent avec des FF, ce qui abîmait le jeu (lettres ou textes manquants). Le patch écrit maintenant tout lui-même. La ROM française obtenue est identique à celle de la v1.0 (mêmes empreintes).
 
 Vérifié à l'émulateur : intro animée, écran titre, création de partie (rang, nom, fabricant, nom de code),
 prologue, scène d'ouverture, première mission et son tutoriel, combat (commandes, icônes, répliques,
